@@ -147,7 +147,7 @@ The Power BI dashboard provides a consolidated view of CRM sales performance thr
 
 **Dashboard Preview:**
 
-![CRM Sales Performance Dashboard](Dashboard Snapshot/Page%202.png)
+![CRM Sales Performance Dashboard](Dashboard Snapshot.png)
 
 ---
 
