@@ -168,7 +168,7 @@ The Power BI dashboard provides a consolidated view of CRM sales performance thr
 ## <h2><a id="author--contact"></a>Author & Contact</h2>
 
 **Sumit Bhagat**  
-Aspiring Data Analyst
+  Data Analyst
 
 📧 Email: sumitbhagat066@gmail.com  
 🔗 LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/sumitbhagat01x/)  
