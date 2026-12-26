@@ -176,7 +176,7 @@ CRM-Sales-Analysis/
 
 ## Dashboard Preview
 
-![CRM Sales Dashboard](Images/Dashboard_Snapshot.png)
+![CRM Sales Dashboard](Dashboard%20Snap%20Shot.png)
 
 ## Author
 
