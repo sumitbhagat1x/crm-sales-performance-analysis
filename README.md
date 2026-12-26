@@ -183,5 +183,5 @@ CRM-Sales-Analysis/
 **Sumit Bhagat**
 
 - GitHub: [sumitbhagat1x](https://github.com/sumitbhagat1x)
-- LinkedIn: [Sumit Bhagat](https://www.linkedin.com/in/sumitbhagatofficial/)
+- LinkedIn: [Sumit Bhagat]([https://www.linkedin.com/in/sumitbhagatofficial/](https://www.linkedin.com/in/sumitbhagatofficial/))
 - Email: sumitbhagat066@gmail.com
